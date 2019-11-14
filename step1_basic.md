@@ -28,7 +28,8 @@ type Block struct {
 }
 ```
 
-区块的hash，一般使用sha-256算法，对timestamp，data，prev_hash进行hash得到。确保hash是当前区块的唯一指纹
+区块的hash，一般使用sha-256算法，对timestamp，data，prev_hash进行hash得到。确保hash是当前区块的唯一指纹。
+hash算法的详细介绍，见[HASH算法介绍](https://github.com/xuelang-algo/blockchain_go/wiki/step1_hash)
 
 ```golang
 func (b *Block) SetHash() {
