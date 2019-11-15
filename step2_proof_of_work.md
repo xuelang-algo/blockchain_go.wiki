@@ -47,7 +47,7 @@ SHA-256本质也是一个hash算法，但sha频繁使用在加密、安全领域
 
 hashcash是一种基于hash算法的工作证明的算法，其思想是，对于任意一组字符串data，通过添加一个counter，让data+counter组合后的字符串，hash后的结果（二进制），前N位都是0。
 
-![IMG](https://github.com/xuelang-algo/blockchain_go/wiki/hashing-example2.png)
+![IMG](https://github.com/xuelang-algo/blockchain_go/wiki/hashcash-example.png)
 
 如上图，"I like donuts" 的hash值并不符合要求，可以找到一个counter=ca07ca，
 使得"I like donutsca07ca"的hash值，前24位都为0
