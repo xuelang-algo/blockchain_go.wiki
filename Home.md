@@ -3,8 +3,7 @@
 ## 目录
 
 1. [区块链基本概念](https://github.com/xuelang-algo/blockchain_go/wiki/step1_basic)使用golang实现一个最简单的区块链
-2. [Proof-of-Work](https://jeiwan.cc/posts/building-blockchain-in-go-part-2/)
-[WIKI](https://github.com/xuelang-algo/blockchain_go/wiki/step2_proof_of_work)
+2. [Proof-of-Work](https://github.com/xuelang-algo/blockchain_go/wiki/step2_proof_of_work) sha-256 hash算法介绍，工作证明方法及实现
 3. [Persistence and CLI](https://jeiwan.cc/posts/building-blockchain-in-go-part-3/)
 [WIKI](https://github.com/xuelang-algo/blockchain_go/wiki/step3_persistence)
 4. [Transactions 1](https://jeiwan.cc/posts/building-blockchain-in-go-part-4/)
